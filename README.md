@@ -1,4 +1,4 @@
-# Patreon (patreon)
+# Patreon
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,62 +66,123 @@
 
 Patreon is a membership platform for creators offering tiered subscriptions, content publishing, community, and payments. The Patreon API v2 follows the JSON:API specification and exposes campaigns, members, posts, tiers, benefits, and webhooks via OAuth 2.0.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/patreon/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/patreon/refs/heads/main/apis.yml)
+**Areas:** Creator Economy · Membership · Subscription · Content · Community
 
-## Tags
+## Patreon on APIs.io
 
-- Creator Economy
-- Membership
-- Subscription
-- Content
-- Community
+Everything profiled for Patreon is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/patreon/](https://apis.io/providers/patreon/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (2)
 
-- **Created:** 2026-05-08
-- **Modified:** 2026-05-08
+- [Patreon API v2](https://apis.io/apis/patreon/patreon-api-v2/) — The Patreon REST API v2 follows the JSON:API specification. It exposes campaigns, members (patrons), posts, tiers, benefits, addresses, and webhooks.…
+- [Patreon Oauth2 API](https://apis.io/apis/patreon/patreon-oauth2-api/) — The Oauth2 API from Patreon — 13 operation(s) for oauth2.
 
-## APIs
+### Published properties
 
-### Patreon API v2
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-The Patreon REST API v2 follows the JSON:API specification. It exposes campaigns, members (patrons), posts, tiers, benefits, addresses, and webhooks. Authentication uses OAuth 2.0 with creator-issued access tokens or three-legged OAuth flows.
+#### GraphQL (1)
 
-- **Human URL:** [https://docs.patreon.com/](https://docs.patreon.com/)
-- **Base URL:** `https://www.patreon.com/api/oauth2/v2`
+GraphQL schemas.
 
-#### Tags
+- [Moved to /providers/patreon/](https://apis.io/graphqls/patreon/patreon-graphql/)
 
-- Creator Economy
-- Membership
-- Campaigns
-- Members
-- Posts
-- Webhooks
+#### Agentic access (1)
 
-#### Properties
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Documentation](https://docs.patreon.com/)
-- [Authentication](https://docs.patreon.com/#oauth)
-- [Sign Up](https://www.patreon.com/portal/registration/register-clients)
-- [Webhooks](https://docs.patreon.com/#webhooks)
-- [Postman Collection](collections/patreon.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/patreon.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Patreon Agentic Access](https://apis.io/agentic-access/patreon/patreon-agentic-access/)
 
-## Common Properties
+#### Collections (2)
 
-- [GitHub Organization](https://github.com/Patreon)
-- [LinkedIn](https://www.linkedin.com/company/patreon)
+Postman and Open Collection request collections.
+
+- [Patreon API v2](https://apis.io/collections/patreon/open-patreon/)
+- [Patreon API v2 Oauth2 API](https://apis.io/collections/patreon/open-patreon-oauth2-api/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Patreon Authentication](https://apis.io/security/patreon/patreon-authentication/)
+- [Patreon Domain Security](https://apis.io/security/patreon/patreon-domain-security/)
+- [Patreon Vulnerability Disclosure](https://apis.io/security/patreon/patreon-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Patreon Plans Pricing](https://apis.io/plans/patreon/patreon-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Patreon Rate Limits](https://apis.io/rate-limits/patreon/patreon-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Patreon Finops](https://apis.io/finops/patreon/patreon-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://www.patreon.com/)
-- [Portal](https://docs.patreon.com/)
-- [Sign Up](https://www.patreon.com/portal/registration/register-clients)
-- [Forums](https://www.patreondevelopers.com/)
 - [Pricing](https://www.patreon.com/pricing)
-- [Plans](plans/patreon-plans-pricing.yml)
-- [Rate Limits](rate-limits/patreon-rate-limits.yml)
-- [Fin Ops](finops/patreon-finops.yml)
+- [GitHub](https://github.com/Patreon)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 31.2** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 45.2 |
+| Contract governance | 0.0 |
+| Operational transparency | 14.5 |
+| Developer ergonomics | 29.8 |
+| Access clarity | 28.9 |
+
+**Agent readiness 24.3** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | unknown |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/patreon/](https://apis.io/providers/patreon/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Patreon: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/patreon/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
