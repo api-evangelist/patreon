@@ -140,6 +140,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://www.patreon.com/pricing)
 - [Support](https://support.patreon.com)
 - [Security](https://www.patreon.com/policy/security)
+- [Privacy policy](https://privacy.patreon.com/)
 - [GitHub](https://github.com/Patreon)
 - [Status](https://status.patreon.com/)
 
