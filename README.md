@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Patreon is a membership platform for creators offering tiered subscriptions, content publishing, community, and payments. The Patreon API v2 follows the JSON:API specification and exposes campaigns, members, posts, tiers, benefits, and webhooks via OAuth 2.0.
+Patreon is a membership platform that enables creators to build sustainable income through tiered subscriptions, exclusive content publishing, community engagement, and integrated payment processing. The service supports a wide range of creator types, from video producers and podcasters to writers and visual artists, offering tools for direct fan interaction, merchandise sales, and patron management. The Patreon API v2 follows the JSON:API specification and exposes campaigns, members, posts, tiers, benefits, and webhooks via OAuth 2.0, allowing developers to integrate Patreon functionality into their own applications and services.
 
 **Areas:** Creator Economy · Membership · Subscription · Content · Community
 
@@ -81,12 +81,6 @@ Everything profiled for Patreon is published on APIs.io rather than in this repo
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/patreon/](https://apis.io/graphqls/patreon/patreon-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
@@ -99,6 +93,18 @@ Postman and Open Collection request collections.
 
 - [Patreon API v2](https://apis.io/collections/patreon/open-patreon/)
 - [Patreon API v2 Oauth2 API](https://apis.io/collections/patreon/open-patreon-oauth2-api/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Patreon Oauth2 Api Phrasing Overlay](https://apis.io/overlays/patreon/patreon-oauth2-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Patreon API Rules](https://apis.io/rules/patreon/patreon-rules/)
 
 #### Security (3)
 
@@ -132,22 +138,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.patreon.com/)
 - [Pricing](https://www.patreon.com/pricing)
+- [Support](https://support.patreon.com)
+- [Security](https://www.patreon.com/policy/security)
 - [GitHub](https://github.com/Patreon)
+- [Status](https://status.patreon.com/)
 
 ## API Evangelist rating
 
-**Kin Score 31.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 45.2 |
-| Contract governance | 0.0 |
-| Operational transparency | 14.5 |
+| Contract quality | 47.1 |
+| Contract governance | 13.6 |
+| Operational transparency | 25.0 |
 | Developer ergonomics | 29.8 |
-| Access clarity | 28.9 |
+| Access clarity | 23.4 |
 
-**Agent readiness 24.3** — agent-aware
+**Agent readiness 23.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -160,16 +169,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
 
